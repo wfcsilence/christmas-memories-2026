@@ -153,22 +153,49 @@ body.daylight footer{background:linear-gradient(transparent,#375770b2)}
 #photoPreview{position:fixed;inset:0;z-index:30;background:radial-gradient(ellipse,#1a353bdd,#03101aee);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:16px;overflow:auto}#photoResult{display:block;max-width:min(94vw,1280px);max-height:calc(100dvh - 86px);object-fit:contain;box-shadow:0 12px 45px #0008;border-radius:2px}#photoActions{display:flex;gap:12px;align-items:center}#photoSave{display:inline-block;text-decoration:none;font:inherit;cursor:pointer;background:linear-gradient(125deg,#ffe8b9,#d2a063);color:#261c17;padding:9px 17px;border-radius:26px;border:1px solid #ffe0a9}#photoSave:hover{text-decoration:underline}
 @media(max-height:540px){#photoButton{bottom:8px;right:8px;width:41px;height:41px;padding:7px}#photoButton svg{width:23px;height:23px}#photoPreview{padding:7px;gap:7px}#photoResult{max-height:calc(100dvh - 54px)}#photoActions button,#photoSave{padding:6px 13px}#menu{padding-right:55px}}
 @media(min-height:541px){#menu{padding-right:68px;padding-left:68px}}
+
+/* A distinct landscape welcome card: left identity, right invitation/actions.
+   Desktop keeps exactly the same stacked layout. */
+.introIdentity,.introContent{display:contents}
+@media(max-height:540px) and (min-aspect-ratio:1/1){
+ #intro{padding:12px 14px;display:grid;place-items:center;overflow:auto}
+ #introPanel{display:grid;grid-template-columns:minmax(0,.91fr) minmax(0,1.09fr);align-items:center;column-gap:clamp(12px,2.5vw,22px);width:min(740px,calc(100vw - 30px));max-height:calc(100dvh - 24px);padding:clamp(16px,4vh,24px) clamp(18px,3.25vw,32px);overflow:auto;text-align:center}
+ #introPanel::before{inset:8px}
+ #introPanel .introIdentity,#introPanel .introContent{display:flex;min-width:0;flex-direction:column;align-items:center;justify-content:center}
+ #introPanel .introIdentity{padding-right:clamp(8px,2vw,20px);border-right:1px solid #d8b98055;align-self:stretch}
+ #introPanel .year{font-size:clamp(9px,1.75vh,11px);letter-spacing:.14em;white-space:normal;line-height:1.45}
+ #introPanel svg{display:block;width:clamp(38px,13vh,62px);height:clamp(38px,13vh,62px);margin:clamp(5px,1.5vh,9px) auto 1px}
+ #introPanel h1{font-size:clamp(24px,7.8vh,38px);line-height:1.05;margin:8px 0 3px;max-width:100%;text-wrap:balance;overflow-wrap:normal}
+ #introPanel h1 span{font-size:.52em;letter-spacing:.23em;margin-top:6px}
+ #introPanel .subtitle{font-size:clamp(10px,2.7vh,12px);line-height:1.35;margin:7px 0 0;max-width:98%}
+ #introPanel .rule{display:none}
+ #introPanel .greeting{font:clamp(12px,3.65vh,16px)/1.65 "Songti SC",SimSun,serif;max-width:100%;margin:0 auto 8px}
+ #readyText{font-size:clamp(10px,2.85vh,12px);min-height:0;line-height:1.35;max-width:100%;overflow-wrap:anywhere}
+ #introPanel .introactions{display:flex;justify-content:center;flex-wrap:wrap;gap:7px;width:100%;margin:10px 0 0}
+ #introPanel .introactions button,#startJourney{padding:8px 12px;font-size:clamp(11px,3.35vh,14px);min-height:34px;white-space:nowrap;line-height:1.2}
+ #introPanel small{max-width:100%;font:clamp(10px,2.75vh,12px)/1.45 "Microsoft Yahei",sans-serif;margin-top:10px;color:#cfc3ac}
+ #introPanel a{font-size:clamp(10px,2.8vh,12px)}#liteLink{margin-top:7px}
+}
+@media(max-height:340px) and (min-aspect-ratio:1/1){#intro{padding:8px 10px}#introPanel{width:min(740px,calc(100vw - 20px));padding:15px 18px;max-height:calc(100dvh - 16px);column-gap:12px}#introPanel h1{font-size:clamp(23px,7.9vh,29px)}#introPanel svg{width:38px;height:38px}#introPanel .greeting{margin-bottom:5px;line-height:1.45}#introPanel .introactions{margin-top:7px;gap:5px}#introPanel .introactions button,#startJourney{min-height:30px;padding:6px 10px}#introPanel small{margin-top:6px}#liteLink{margin-top:5px}}
 </style><body>
 <header><div id="date"></div><b id="name"></b><div id="place"></div></header><aside id="hint">左键平移　右键旋转　滚轮缩放</aside>
 <nav><button id="sound" title="点击切换：音乐与自然声 / 仅自然声 / 静音">开启声音</button><button id="freeze">暂停动画</button><button id="quality" title="自动调节分辨率，不减少模型细节">画质：自动</button><button id="daymode" title="切换冬日白天与圣诞夜晚">白天模式</button><button id="rail">显示路线</button></nav>
 <div id="load" role="status">正在点亮小镇的窗灯…</div>
 <section id="intro" aria-label="圣诞礼物">
   <div id="introPanel">
+   <div class="introIdentity">
    <div class="year">A GIFT FOR YOU · 25 DEC 2026</div>
    <svg viewBox="0 0 100 100" fill="none" stroke="#edc888" stroke-width="1.6" aria-hidden="true"><circle cx="50" cy="50" r="44" stroke-dasharray="1 5"/><path d="M50 8l3.6 9.4 10 1.1-7.7 6.8 2 9.7-7.9-5-8.2 5 2-9.7-7.5-6.8 10-1.1z" fill="#e6b871" stroke="none"/><path d="M50 30 37 46h7L29 64h9L18 83h64L62 64h9L56 46h7Z"/><path d="M50 83v9 M34 62c9 4 24 5 34 0 M40 47c7 3 15 3 21 0"/><circle cx="46" cy="54" r="2" fill="#edc888"/><circle cx="60" cy="70" r="2.4" fill="#edc888"/><circle cx="30" cy="77" r="2" fill="#edc888"/></svg>
    <h1>Christmas Memories<span>2026</span></h1>
    <div class="subtitle">A little town, a year of wonderful memories.</div>
+   </div><div class="introContent">
    <div class="rule"></div>
    <p class="greeting">送给你的一座冬日小镇。<br>从第一间木屋出发，跟着圣诞老人，<br>去拆开藏在灯火里的八份回忆。</p>
    <div id="readyText" role="status">正在点亮星星与窗灯，请稍候…</div>
    <div class="introactions"><button disabled id="startJourney">跟随圣诞老人</button><button disabled id="startFree">自由漫游</button></div>
    <small>相册中可以点击照片放大；最后在圣诞树下拆开来信。<br>开启声音后，可听到轻柔的音乐与自然声。</small>
    <a id="liteLink" href="#" hidden>使用轻享相册模式</a>
+   </div>
   </div>
 </section><footer><div id="keeps" hidden></div><div id="toast"></div><button id="play">跟随圣诞老人</button> <button id="free">自由漫游</button><div id="menu"></div></footer>
 <div id="burst"></div><button hidden id="gift">拆礼物</button>
