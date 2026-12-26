@@ -1,0 +1,32 @@
+name: 体验问题 / Bug report
+description: 反馈场景、相册、拍照或手机端问题
+title: "[Bug] "
+body:
+  - type: dropdown
+    id: experience
+    attributes:
+      label: 使用版本
+      options:
+        - 完整 3D 版
+        - 轻享版
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: 设备与浏览器
+      description: 例如 Windows 11 / Chrome；手机型号与浏览器（请勿提供序列号）
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 出现了什么问题？
+      description: 如果可能，描述复现步骤、站点、白天或夜晚、画质等。
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: 场景截图（可选）
+      description: 只上传不含私人相册、来信或其他人的个人信息的截图。

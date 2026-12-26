@@ -1,0 +1,7 @@
+{
+  "name": "christmas-memories-2026",
+  "private": true,
+  "version": "12.0.0",
+  "scripts": {"build": "node scripts/build.cjs", "serve": "python -m http.server 8000"},
+  "dependencies": {"three": "0.188.0", "esbuild": "0.28.2", "html2canvas": "1.4.1"}
+}

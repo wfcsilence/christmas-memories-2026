@@ -1,0 +1,11 @@
+name: 小镇建议 / Feature request
+description: 提出体验或场景细节建议
+title: "[Suggestion] "
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: 你的建议
+      description: 请描述相关景点或功能，以及希望怎样改善。
+    validations:
+      required: true
