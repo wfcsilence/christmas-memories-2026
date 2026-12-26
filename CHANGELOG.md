@@ -24,9 +24,28 @@
 - 移动设备竖持时将逻辑视口自动横向布局，桌面视图维持正常。
 - 明信片截图支持景点漫游、相册及来信，保留圣诞邮戳、标题、署名。
 
-历史个人照片并未作为多个旧版本的重复归档；当前发布仅包含最终网页所需的相册资源与来信。
+V1–V11 的历史场景与交互已在线补录；V5 起统一引用当前已授权公开的相册与最终来信，不额外归档旧信稿或照片原件。各历史 Release 随附规范化离线包。
 
 ## V12.0.1 · 手机欢迎页布局补丁
 
 - 手机横屏或竖持自动横屏时，欢迎页采用双栏身份与内容布局；主标题和旅程操作不再相互挤压，入口完整可见。
 - 保留桌面欢迎页、全部相册和来信、模型与拍照功能。此补丁属于 V12，不新增作品迭代编号。
+
+## 历史版本在线体验
+
+[十二代历史展示页](https://wfcsilence.github.io/christmas-memories-2026/versions/) · 历史版本提交为补录，原有 V12.0.1 主站不会降级。
+
+| 版本 | 在线 3D | 轻享 | 发布说明与下载 |
+| --- | --- | --- | --- |
+| V1 · 雪镇定景 | [体验](https://wfcsilence.github.io/christmas-memories-2026/versions/v1.0.0/) | — | [Release](https://github.com/wfcsilence/christmas-memories-2026/releases/tag/v1.0.0) |
+| V2 · 灯火河湾 | [体验](https://wfcsilence.github.io/christmas-memories-2026/versions/v2.0.0/) | — | [Release](https://github.com/wfcsilence/christmas-memories-2026/releases/tag/v2.0.0) |
+| V3 · 冬夜漫游 | [体验](https://wfcsilence.github.io/christmas-memories-2026/versions/v3.0.0/) | — | [Release](https://github.com/wfcsilence/christmas-memories-2026/releases/tag/v3.0.0) |
+| V4 · 雪夜橱窗 | [体验](https://wfcsilence.github.io/christmas-memories-2026/versions/v4.0.0/) | — | [Release](https://github.com/wfcsilence/christmas-memories-2026/releases/tag/v4.0.0) |
+| V5 · 雪橇来信 | [体验](https://wfcsilence.github.io/christmas-memories-2026/versions/v5.0.0/) | — | [Release](https://github.com/wfcsilence/christmas-memories-2026/releases/tag/v5.0.0) |
+| V6 · 圣诞礼物 | [体验](https://wfcsilence.github.io/christmas-memories-2026/versions/v6.0.0/) | [轻享](https://wfcsilence.github.io/christmas-memories-2026/versions/v6.0.0/lite.html) | [Release](https://github.com/wfcsilence/christmas-memories-2026/releases/tag/v6.0.0) |
+| V7 · 冬日精修 | [体验](https://wfcsilence.github.io/christmas-memories-2026/versions/v7.0.0/) | [轻享](https://wfcsilence.github.io/christmas-memories-2026/versions/v7.0.0/lite.html) | [Release](https://github.com/wfcsilence/christmas-memories-2026/releases/tag/v7.0.0) |
+| V8 · 雪夜光影 | [体验](https://wfcsilence.github.io/christmas-memories-2026/versions/v8.0.0/) | [轻享](https://wfcsilence.github.io/christmas-memories-2026/versions/v8.0.0/lite.html) | [Release](https://github.com/wfcsilence/christmas-memories-2026/releases/tag/v8.0.0) |
+| V9 · 星灯圣诞 | [体验](https://wfcsilence.github.io/christmas-memories-2026/versions/v9.0.0/) | [轻享](https://wfcsilence.github.io/christmas-memories-2026/versions/v9.0.0/lite.html) | [Release](https://github.com/wfcsilence/christmas-memories-2026/releases/tag/v9.0.0) |
+| V10 · 昼夜星愿 | [体验](https://wfcsilence.github.io/christmas-memories-2026/versions/v10.0.0/) | [轻享](https://wfcsilence.github.io/christmas-memories-2026/versions/v10.0.0/lite.html) | [Release](https://github.com/wfcsilence/christmas-memories-2026/releases/tag/v10.0.0) |
+| V11 · 圣诞街灯 | [体验](https://wfcsilence.github.io/christmas-memories-2026/versions/v11.0.0/) | [轻享](https://wfcsilence.github.io/christmas-memories-2026/versions/v11.0.0/lite.html) | [Release](https://github.com/wfcsilence/christmas-memories-2026/releases/tag/v11.0.0) |
+| V12 · 小镇烟火 | [体验](https://wfcsilence.github.io/christmas-memories-2026/) | [轻享](https://wfcsilence.github.io/christmas-memories-2026/lite.html) | [Release](https://github.com/wfcsilence/christmas-memories-2026/releases/tag/v12.0.1) |

@@ -6,7 +6,7 @@
 
 *An interactive Christmas diorama, a sleigh journey, and a year's shared memories.*
 
-[进入圣诞小镇](https://wfcsilence.github.io/christmas-memories-2026/)　·　[轻享相册](https://wfcsilence.github.io/christmas-memories-2026/lite.html)　·　[版本迭代](CHANGELOG.md)
+[进入圣诞小镇](https://wfcsilence.github.io/christmas-memories-2026/)　·　[轻享相册](https://wfcsilence.github.io/christmas-memories-2026/lite.html)　·　[十二版在线迭代](https://wfcsilence.github.io/christmas-memories-2026/versions/)　·　[版本说明](CHANGELOG.md)　·　[离线下载](https://github.com/wfcsilence/christmas-memories-2026/releases/latest)
 
 [![圣诞小镇 V12 雪夜全景](docs/overview-night.jpg)](https://wfcsilence.github.io/christmas-memories-2026/)
 
@@ -33,7 +33,7 @@
 - **个性化**：切换白天 / 夜晚、自动 / 精细 / 流畅画质、动画、音效与路线。若 WebGL 不可用，可选轻享模式。
 - **手机**：竖持时应用布局自动在屏幕内横向呈现，无需用户改变系统旋转锁定；已横持的手机与电脑按原方向显示。V12.0.1 优化手机横向欢迎页为自适应双栏，进入旅程与自由漫游按钮保持完整可见。手机浏览器可能需要手动长按保存图片；请优先使用系统浏览器。
 
-> GitHub Pages 是在线版：界面、几何压缩包和相册图片分别加载，照片在打开页面时按需读取。首次加载 3D 环境需下载约 20 MiB 无损压缩模型；等待时可以切换轻享模式。用户此前的完整离线单文件版本仍独立保留在本地。
+> GitHub Pages 是在线版：界面、几何压缩包和相册图片分别加载，照片在打开页面时按需读取。首次加载 3D 环境需下载约 20 MiB 无损压缩模型；等待时可以切换轻享模式。离线版也可由 [Release](https://github.com/wfcsilence/christmas-memories-2026/releases/latest) 下载，解压后直接打开 HTML。
 
 ## 画面一览
 
@@ -79,6 +79,14 @@
 
 项目历经十二次主要迭代：从空间定景到完整送礼叙事，再到角色、灯光、昼夜、沿街细节、烟花风轮与拍照交互。完整过程见 [CHANGELOG.md](CHANGELOG.md)，实现结构与兼容性说明见 [Architecture](docs/architecture.md)。
 
+## 十二代迭代展示
+
+![十二代真实场景截图](docs/history/iterations.jpg)
+
+[打开十二代历史展示页](https://wfcsilence.github.io/christmas-memories-2026/versions/)　·　[每版详细说明](CHANGELOG.md)　·　[各版 Release](https://github.com/wfcsilence/christmas-memories-2026/releases)
+
+V1–V11 保留当时三维场景、相机与交互；V6 起同时保留轻享版。历史页面各自加载对应的压缩模型，统一使用已经授权公开的相册照片及最终信件，不发布早期私人信稿、照片原件或私人测试截图。当前首页和最新 Release 始终是 V12.0.1。
+
 ## 本地开发和构建
 
 本仓库已经包含静态构建产物，无需安装依赖即可运行：
@@ -104,7 +112,8 @@ npm run build
 - `src/town.js`、`src/fallback.js`、`src/viewer.html`、`src/orientation.html`：WebGL、轻享、交互模板和屏幕适配源文件。
 - `src/town.py`：Blender 5.3.1 程序化建模源脚本。若要重做模型，请先备份编辑成果；脚本中的楷体路径需按本机操作系统调整，不提供系统字体文件。
 - `scripts/build.cjs`：打包静态网页。
-- `docs/`：实拍式 3D 场景预览和明信片样张。
+- `docs/`：实拍式 3D 场景预览、明信片样张及十二代历史截图。
+- `versions/`：V1–V11 的历史网页、独立渲染器和共享压缩资源；V12 始终是根目录的在线最新版。
 
 ### 检查说明
 
@@ -112,7 +121,8 @@ V12 曾针对九站礼物位置、烟囱口、缰绳空间、模型间距及桌�
 
 ## 创作说明
 
-- 作者：**wfcsilence**
+- 创作者及策划：[wfcsilence](https://github.com/wfcsilence)
+- AI 协作开发、建模/交互、测试：[Codex](https://github.com/codex)
 - 基于 Blender、Three.js（MIT）与 html2canvas（MIT）构建，依赖许可见 [docs/third-party](docs/third-party)。
 - 现实地标只作艺术化微缩表达，与景区或机构的官方产品无关。
 - 相册、来信及音频仍为纪念项目内容。公开可浏览不代表对作品及照片授予二次传播或商用许可；本仓库未默认附加整项目开源许可证。
